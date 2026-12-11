@@ -1,0 +1,5 @@
+venv
+antenv
+*.pyc
+__pycache__/
+.pytest_cache/
